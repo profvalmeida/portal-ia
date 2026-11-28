@@ -1,0 +1,50 @@
+.pagina {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--esp-4);
+  padding-block: var(--esp-8);
+}
+
+.codigo {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--cor-primaria);
+}
+
+.titulo {
+  font-size: 36px;
+}
+
+@media (min-width: 768px) {
+  .titulo {
+    font-size: 48px;
+  }
+}
+
+.texto {
+  font-size: 18px;
+  color: var(--cor-texto-suave);
+  max-width: 68ch;
+}
+
+.botao {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: var(--esp-3) 20px;
+  margin-top: var(--esp-4);
+  border-radius: 6px;
+  background: var(--cor-primaria);
+  color: var(--cor-superficie);
+  font-size: 16px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background-color var(--transicao);
+}
+
+.botao:hover {
+  background: var(--cor-primaria-hover);
+}

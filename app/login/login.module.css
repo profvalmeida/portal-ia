@@ -1,0 +1,98 @@
+.pagina {
+  display: flex;
+  justify-content: center;
+  padding-block: var(--esp-6);
+}
+
+@media (min-width: 768px) {
+  .pagina {
+    padding-block: var(--esp-8);
+  }
+}
+
+.cartao {
+  display: flex;
+  flex-direction: column;
+  gap: var(--esp-4);
+  width: 100%;
+  max-width: 400px;
+  padding: var(--esp-5);
+  border: 1px solid var(--cor-borda);
+  border-radius: 8px;
+  background: var(--cor-superficie);
+}
+
+.titulo {
+  font-size: 28px;
+  line-height: 1.2;
+}
+
+.dica {
+  font-size: 14px;
+  color: var(--cor-texto-suave);
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--esp-4);
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: var(--esp-2);
+}
+
+.campo label {
+  font-weight: 500;
+}
+
+.campo input {
+  width: 100%;
+  min-height: 44px;
+  padding: var(--esp-2) var(--esp-3);
+  border: 1px solid var(--cor-texto-suave);
+  border-radius: 6px;
+  background: var(--cor-superficie);
+  color: var(--cor-texto);
+  font: inherit;
+  font-size: 16px;
+}
+
+.erro {
+  padding: var(--esp-3) var(--esp-4);
+  border-left: 4px solid var(--cor-perigo);
+  border-radius: 6px;
+  background: var(--cor-superficie);
+  color: var(--cor-perigo);
+  font-weight: 500;
+}
+
+.botao {
+  min-height: 44px;
+  padding: var(--esp-2) var(--esp-4);
+  border: none;
+  border-radius: 6px;
+  background: var(--cor-primaria);
+  color: var(--cor-superficie);
+  font: inherit;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 200ms;
+}
+
+.botao:hover {
+  background: var(--cor-primaria-hover);
+}
+
+.botao:disabled {
+  cursor: wait;
+  opacity: 0.8;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .botao {
+    transition: none;
+  }
+}

@@ -1,0 +1,141 @@
+.vazio {
+  color: var(--cor-texto-suave);
+}
+
+.manchete {
+  position: relative;
+  display: grid;
+  gap: var(--esp-5);
+}
+
+@media (min-width: 1024px) {
+  .manchete {
+    grid-template-columns: 3fr 2fr;
+    align-items: center;
+    gap: var(--esp-6);
+  }
+}
+
+.mancheteCapa {
+  aspect-ratio: 16 / 9;
+  border-radius: 8px;
+  overflow: hidden;
+  background: var(--cor-borda);
+}
+
+.mancheteCapa img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.mancheteTexto {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--esp-3);
+}
+
+.selo {
+  padding: var(--esp-1) var(--esp-3);
+  border-radius: 6px;
+  background: var(--cor-primaria);
+  color: var(--cor-superficie);
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.categoria {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--cor-primaria);
+}
+
+.mancheteTitulo {
+  font-size: 36px;
+  line-height: 1.1;
+}
+
+@media (min-width: 768px) {
+  .mancheteTitulo {
+    font-size: 48px;
+  }
+}
+
+.mancheteLink {
+  color: var(--cor-texto);
+  text-decoration: none;
+  transition: color var(--transicao);
+}
+
+/* Manchete inteira clicável pelo link do título. */
+.mancheteLink::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+.manchete:hover .mancheteLink {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.mancheteLink:focus-visible {
+  outline: none;
+}
+
+.manchete:has(.mancheteLink:focus-visible) {
+  outline: 2px solid var(--cor-destaque);
+  outline-offset: 2px;
+}
+
+.mancheteResumo {
+  font-size: 18px;
+}
+
+.meta {
+  font-size: 14px;
+  color: var(--cor-texto-suave);
+}
+
+.ultimas {
+  margin-top: var(--esp-7);
+  padding-top: var(--esp-7);
+  border-top: 1px solid var(--cor-borda);
+}
+
+.secaoTitulo {
+  font-size: 28px;
+  margin-bottom: var(--esp-5);
+}
+
+.grade {
+  display: grid;
+  gap: var(--esp-5);
+  list-style: none;
+  padding: 0;
+}
+
+.grade > li {
+  display: flex;
+}
+
+.grade > li > * {
+  flex: 1;
+}
+
+@media (min-width: 640px) {
+  .grade {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .grade {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
