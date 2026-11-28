@@ -1,0 +1,41 @@
+.markdown {
+  max-width: 68ch;
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+.markdown > * + * {
+  margin-top: var(--esp-5);
+}
+
+.markdown h2 {
+  font-size: 28px;
+  margin-top: var(--esp-7);
+}
+
+.markdown h3 {
+  font-size: 22px;
+  margin-top: var(--esp-6);
+}
+
+.markdown ul,
+.markdown ol {
+  padding-left: var(--esp-5);
+}
+
+.markdown li + li {
+  margin-top: var(--esp-2);
+}
+
+.markdown blockquote {
+  border-left: 4px solid var(--cor-primaria);
+  padding: var(--esp-2) 0 var(--esp-2) var(--esp-5);
+  font-family: var(--fonte-titulo);
+  font-size: 22px;
+  line-height: 1.5;
+}
+
+.markdown a {
+  color: var(--cor-destaque);
+  text-underline-offset: 2px;
+}

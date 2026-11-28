@@ -1,0 +1,7 @@
+{
+  "name": "portal-local",
+  "owner": { "name": "Ana Souza" },
+  "plugins": [
+    { "name": "portal", "source": "./plugins/portal", "description": "Skills do portal de notícias" }
+  ]
+}
